@@ -2,6 +2,13 @@
 
 ****
 
+### 2027
+- [Interactive Visual Gym: Evaluating visual assistants with simulated human users in interactive worlds](https://arxiv.org/abs/2611.08286)
+<br>Chenhao Zheng, Zixian Ma, Kai Li, Kanchana Ranasinghe, **Jieyu Zhang**, Artemis Panagopoulou, Weikai Huang, Jianxu Shangguan, Yuanyuan Tan, Silvio Savarese, Juan Carlos Niebles, Ranjay Krishna, Ran Xu, Honglu Zhou.
+<br>*ICLR 2027*
+
+****
+
 ### 2026
 - [Vision-Language Grounding as Bidirectional Concept Correspondence](https://arxiv.org/abs/2608.07886)
 <br>**Jieyu Zhang\***, Ziqi Gao\*, Luke Zettlemoyer, Ranjay Krishna.
